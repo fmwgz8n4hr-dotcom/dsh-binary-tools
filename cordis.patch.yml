@@ -1,0 +1,4 @@
+- insert:
+    - id: binary-tools
+      name: '@local/binary-tools'
+      config: {}

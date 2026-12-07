@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "iOS 二进制分析",
+    "description": "在设备上静态检查 Mach-O、Assets.car、.app/.ipa、Debian 包、plist 与 APK：段表、符号、Objective-C 类、entitlements、ARM64 反汇编与伪代码、交叉引用、Swift 类型与字段、C++ 符号还原、资源表清单、APK v2/v3 签名校验，无需原生分析引擎。",
+    "detail": "docs/DETAIL.md"
+  }
+}

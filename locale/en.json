@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "iOS binary inspection",
+    "description": "Inspect Mach-O images, Assets.car archives, .app/.ipa bundles, Debian packages, plists and APKs on-device: sections, symbols, Objective-C classes, entitlements, ARM64 disassembly and pseudo-C, cross-references, Swift types and fields, C++ demangling, resource-table facts and APK v2/v3 signature verification, without a native analysis engine.",
+    "detail": "docs/DETAIL.md"
+  }
+}
